@@ -1,0 +1,18 @@
+h1{
+    color: blue;
+    text-align: center;
+    
+}
+.img{
+    text-align: center;
+}
+p{
+    text-align: center;
+    color: #f4f1f1;
+    font-size: 30px;
+}
+
+body{
+    background-image: url(oi.png);
+    background-position: center;
+}
